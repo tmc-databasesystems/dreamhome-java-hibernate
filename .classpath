@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<classpath>
+	<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER/org.eclipse.jdt.internal.debug.ui.launcher.StandardVMType/JavaSE-21">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry excluding="main/resources/" kind="src" path="src"/>
+	<classpathentry kind="src" path="src/main/resources"/>
+	<classpathentry kind="lib" path="lib/mysql-connector-j-9.4.0.jar"/>
+	<classpathentry kind="lib" path="lib/hibernate-core-7.1.0.Final.jar"/>
+	<classpathentry kind="lib" path="lib/slf4j-api-2.0.9.jar"/>
+	<classpathentry kind="lib" path="lib/slf4j-simple-2.0.9.jar"/>
+	<classpathentry kind="lib" path="lib/jboss-logging-3.6.1.Final.jar"/>
+	<classpathentry kind="lib" path="lib/classmate-1.5.1.jar"/>
+	<classpathentry kind="lib" path="lib/jakarta.xml.bind-api-3.0.1.jar"/>
+	<classpathentry kind="lib" path="lib/jaxb-runtime-3.0.2.jar"/>
+	<classpathentry kind="lib" path="lib/istack-commons-runtime-4.0.1.jar"/>
+	<classpathentry kind="lib" path="lib/jaxb-core-3.0.2.jar"/>
+	<classpathentry kind="lib" path="lib/jakarta.activation-api-2.1.3.jar"/>
+	<classpathentry kind="lib" path="lib/hibernate-models-1.0.1.jar"/>
+	<classpathentry kind="lib" path="lib/jakarta.persistence-api-3.2.0.jar"/>
+	<classpathentry kind="lib" path="lib/byte-buddy-1.14.8.jar"/>
+	<classpathentry kind="lib" path="lib/jakarta.inject-api-2.0.1.jar"/>
+	<classpathentry kind="lib" path="lib/jakarta.transaction-api-2.0.0.jar"/>
+	<classpathentry kind="lib" path="lib/antlr4-runtime-4.13.2.jar"/>
+	<classpathentry kind="output" path="bin"/>
+</classpath>
